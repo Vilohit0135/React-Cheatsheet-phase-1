@@ -1,23 +1,43 @@
 import logo from './logo.svg';
 import './App.css';
+import Greet from './Components/Greet';
+import Welcome from './Components/Welcome';
+import Hello from './Components/Hello';
+import HelloMessage from './Components/HelloMessage';
+import Class from './Components/Class';
+import Student from './Components/Student';
+import Employee from './Components/Employee';
+import Customer from './Components/Customer';
+import ClassComp from './Components/ClassComp';
+import FuntionalComp from './Components/FuntionalComp';
+
+let a = 'Viloo'
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="row">
+{/* 
+          <Greet />
+          <Welcome/>
+          <Hello/>
+          <HelloMessage name='Ravi' age='25'/>
+          <HelloMessage name='Vilu' age='23'/>
+          <Class name={a} age='23'/>  
+          <Class name='ashwin' age='32'/>
+          <Class name='virat' age='35'/>
+          <Student name= 'Aryan'/>
+          <Student/>
+          <Student/>
+
+
+
+          <Employee name='Virat'/> */}
+          {/* <Customer  name='Ravi' age='25'/> */}
+
+
+        <ClassComp/>
+        <FuntionalComp/>
+      
     </div>
   );
 }
