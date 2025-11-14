@@ -1,70 +1,119 @@
-# Getting Started with Create React App
+# 📘 **Assignment-2: Counter Application**
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Welcome to **Assignment-2: Counter Application**, a simple and interactive React project where both a **Class Component** and a **Function Component** are showcased side-by-side to perform the same functionality — a counter application!
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🎯 **Project Objective**
 
-### `npm start`
+Build a React-based counter application using:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- ✔ **Class Component**
+- ✔ **Function Component**
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Both must include:
 
-### `npm test`
+- ➕ Increment button  
+- ➖ Decrement button  
+- 🛑 Counter cannot go below **0**  
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🖥️ **Application UI Overview**
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 🔹 **Main Heading**
+**“Assignment-2 Counter Application”**
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 🔹 **Two Counters Displayed in a Row**
+| Class Component Counter | Function Component Counter |
+|-------------------------|----------------------------|
+| Shows current count     | Shows current count        |
+| + and – buttons         | + and – buttons            |
+| Value never goes below 0| Value never goes below 0   |
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## ✨ **Features**
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- 🔥 React-based project  
+- 🎨 Clean and attractive UI  
+- ⚛️ Demonstrates both **Class & Function Components**  
+- 🧩 Beginner‑friendly  
+- 🛑 Prevents negative counter values  
+- 📌 Proper headings and structure  
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 📸 **Screenshots (Add Your Own)**
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Add your application screenshots inside:
 
-## Learn More
+```
+/screenshots
+   ├── screenshot1.png
+   ├── screenshot2.png
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Example placeholder:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```
+![Preview](./screenshots/screenshot1.png)
+```
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 📂 **Project Structure (General Example)**
 
-### Analyzing the Bundle Size
+```
+Assignment-2/
+ ├── src/
+ │    ├── components/
+ │    ├── App.js
+ │    ├── index.js
+ │    └── styles.css
+ ├── public/
+ ├── package.json
+ └── README.md
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## ▶️ **How to Run the Project**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+1. Install dependencies  
+   ```
+   npm install
+   ```
 
-### Advanced Configuration
+2. Start the development server  
+   ```
+   npm start
+   ```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+3. Open browser at  
+   ```
+   http://localhost:3000
+   ```
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 📚 **What You Learn**
 
-### `npm run build` fails to minify
+- Difference between **Class Components** and **Function Components**  
+- How to manage state using:
+  - `this.state`
+  - `useState` Hook  
+- Basic UI layout  
+- React event handling with `onClick`  
+- Component‑based architecture  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## 🧑‍🎓 **Created By**
+
+### **K Vilohit**  
+Frontend Developer • React Learner
+
+---
+
+## ⭐ **Enjoy the Assignment & Keep Learning React!**
