@@ -15,7 +15,10 @@ let a = 'Viloo'
 
 function App() {
   return (
-    <div className="row">
+    <div className="main">
+      <h1>
+        Assignment-2 Counter Application
+      </h1>
 {/* 
           <Greet />
           <Welcome/>
@@ -34,9 +37,11 @@ function App() {
           <Employee name='Virat'/> */}
           {/* <Customer  name='Ravi' age='25'/> */}
 
-        <h1>Assignment-2 Counter Application</h1>
-        <ClassComp/>
-        <FuntionalComp/>
+        <div className='row'>
+          <ClassComp/>
+          <FuntionalComp/>
+        </div>
+
       
     </div>
   );
